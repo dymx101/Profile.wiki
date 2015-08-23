@@ -17,14 +17,15 @@ I have been a software developer and research professional with 10+ years experi
 
 ## ￼Skills & Expertise
 - Proficient in Objective-C (5 years) / C (10+ years) / C++ (8 years) / Swift(0.5 year)   
-- Experience with UIKit/Foundation/CoreData/CoreFoundation/ CoreGraphics/CoreAnimation/SQLite frameworks and related technologies such as ARC/ Blocks/GCD/KVC/KVO/ AutoLayout
+- Experience with UIKit/Foundation/CoreData/CoreFoundation/CoreGraphics/CoreAnimation
+- Experience with SQLite frameworks and related technologies such as ARC/ Blocks/GCD/KVC/KVO/ AutoLayout
 - Experience with third party libraries such as AFNetworking/Masonry/JsonModel/FMDB/SDWebImage/Pop 
 - Experience with swift
 - Experience with Android development
 
 
 ## Experience
-`Febuary 2013 - Present / Wuhan, Hubei, China`    
+`Febuary 2013 - March 2015 / Wuhan, Hubei, China`    
 **Principal Software Engineer at Gagein Inc.**    
 Working on Gagein Mobile app, designed, implemented and released the iOS app, lead the mobile DEV team to deliver high quality product.    
 
@@ -47,5 +48,4 @@ Master Of Engineering(On-job), E-Commerce, 2010 - 2011
 
 **Wuhan University Of Technology**    
 Bachelor of Engineering, Traffic Engineering, 1995 - 1999    
-
 
