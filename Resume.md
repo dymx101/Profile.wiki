@@ -33,19 +33,19 @@ Working on Gagein Mobile app, designed, implemented and released the iOS app, le
 Designed and implemented the foundation and the architecture of the iOS app.   
  
 `October 2008 - March 2012 / Shanghai, China`    
-_Senior Symbian & iOS Engineer at TTPod Inc._    
+**Senior Symbian & iOS Engineer at TTPod Inc.**    
 Designed and implemented the foundation and the architecture of the Symbian & iOS for TTPod app.
 
 `September 1999 - October 2008 / Wuhan, Hubei, China`    
-**Software Engineer at Hubei Road & Bridge Corp. **   
+**Software Engineer at Hubei Road & Bridge Corp.**     
 Designed, implemented and kept maintaining the website of the company, developed and kept maintaining the OA system for the company.    
 
 ## Education
 
-Huazhong University of Science and Technology    
+**Huazhong University of Science and Technology **   
 Master Of Engineering(On-job), E-Commerce, 2010 - 2011
 
-Wuhan University Of Technology    
+**Wuhan University Of Technology**    
 Bachelor of Engineering, Traffic Engineering, 1995 - 1999    
 
 
