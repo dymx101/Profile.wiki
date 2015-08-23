@@ -50,7 +50,12 @@ Master Of Engineering(On-job), E-Commerce, 2010 - 2011
 Bachelor of Engineering, Traffic Engineering, 1995 - 1999    
 
 
-## Projects
-1HaoDian Online Store App
-[Download Link](https://itunes.apple.com/us/app/1hao-dian/id427457043?mt=8)
-![http://a1.mzstatic.com/us/r30/Purple1/v4/68/5a/77/685a77dd-d192-95a9-09c3-f5a3d1bc1be9/screen322x572.jpeg](HomePage)
+## Projects & Apps
+**1HaoDian Online Store App**    
+[AppStore Link](https://itunes.apple.com/us/app/1hao-dian/id427457043?mt=8)
+
+**Kelu**    
+[AppStore Link](https://itunes.apple.com/cn/app/id929093388)
+
+**PathSource**    
+[AppStore Link](https://itunes.apple.com/us/app/id905853318)
