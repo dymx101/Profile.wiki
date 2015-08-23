@@ -1,0 +1,48 @@
+# Yiming Dong    
+
+dymx101@hotmail.com     
++8618942901766      
+382 Youyi Ave, Wuchang District,  Wuhan, Hubei, China    
+
+
+Currently, I am a principal software engineer & mobile team leader at Gagein. I have worked on the Gagein mobile app for both iOS and Android. I designed, implemented and delivered all the features of the iOS app from the prototype to the current version, mean while I keep leading and managing the mobile team to work hard to provide mobile products of the best quality.   
+
+Before joining Gagein, I worked at yhd.com(1号店) as a senior iOS engineer. I designed and implemented the foundation as well as the architecture of its iOS app, contributed full stack code from UI to database infrastructure for 5 major releases.    
+
+I have been programming on iOS since 2010, and gained skills and experiences in both designing and implementing apps, I am familiar with agile software development process and fast iterative cycles, and also passionate about Apple's new technologies and leveraging them in software development. I am comfortable and capable of working with large codebase.    
+
+I have been a software developer and research professional with 10+ years experience. I make it my goal to create software with the user in mind, creating applications with a useable and intuitive user interface experience. I also understand the importance of creating highly readable and easily maintainable source code. I am constantly striving to learn new technologies and look to ways to better myself in this rapidly changing industry.    
+
+## ￼Skills & Expertise
+- Proficient in Objective-C (5) / C (10+) / C++ (8)    
+- Experience with UIKit/Foundation/CoreData/CoreFoundation/ CoreGraphics/CoreAnimation/SQLite frameworks and related technologies such as ARC/ Blocks/GCD/KVC/KVO/ AutoLayout
+- Experience with third party libraries such as AFNetworking/Masonry/JsonModel/FMDB/SDWebImage/Pop 
+- Experience with swift
+- Experience with Android development
+
+## Experience
+Febuary 2013 - Present / Wuhan, Hubei, China    
+Principal Software Engineer at Gagein Inc.    
+Working on Gagein Mobile app, designed, implemented and released the iOS app, lead the mobile DEV team to deliver high quality product.    
+
+June 2012 - Febuary 2013 / Wuhan, Hubei, China    
+Senior iOS Engineer at NewHai Info Tech ShangHai Ltd.     
+Designed and implemented the foundation and the architecture of the iOS app.   
+ 
+October 2008 - March 2012 / Shanghai, China    
+Senior Symbian & iOS Engineer at TTPod Inc.    
+Designed and implemented the foundation and the architecture of the Symbian & iOS for TTPod app.
+
+September 1999 - October 2008 / Wuhan, Hubei, China    
+Software Engineer at Hubei Road & Bridge Corp.    
+Designed, implemented and kept maintaining the website of the company, developed and kept maintaining the OA system for the company.    
+
+## Education
+
+Huazhong University of Science and Technology    
+Master Of Engineering(On-job), E-Commerce, 2010 - 2011
+
+Wuhan University Of Technology    
+Bachelor of Engineering, Traffic Engineering, 1995 - 1999    
+
+
