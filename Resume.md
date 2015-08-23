@@ -1,8 +1,8 @@
 # Yiming Dong    
 
-dymx101@hotmail.com     
-+8618942901766      
-382 Youyi Ave, Wuchang District,  Wuhan, Hubei, China    
+`dymx101@hotmail.com     `
+`+8618942901766      `
+`382 Youyi Ave, Wuchang District,  Wuhan, Hubei, China `   
 
 
 Currently, I am a principal software engineer & mobile team leader at Gagein. I have worked on the Gagein mobile app for both iOS and Android. I designed, implemented and delivered all the features of the iOS app from the prototype to the current version, mean while I keep leading and managing the mobile team to work hard to provide mobile products of the best quality.   
