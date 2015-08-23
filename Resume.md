@@ -42,7 +42,7 @@ Designed, implemented and kept maintaining the website of the company, developed
 
 ## Education
 
-**Huazhong University of Science and Technology **   
+**Huazhong University of Science and Technology**   
 Master Of Engineering(On-job), E-Commerce, 2010 - 2011
 
 **Wuhan University Of Technology**    
