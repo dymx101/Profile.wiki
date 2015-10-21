@@ -26,14 +26,14 @@ objc_msgSend根据对象的isa指针，找到对应的类，在该类的调度�
 
 
 ###以下代码运行结果如何？
-`- (void)viewDidLoad    
-{    
-    [super viewDidLoad];    
-    NSLog(@"1");    
-    dispatch_sync(dispatch_get_main_queue(), ^{    
-        NSLog(@"2");     
-    });    
-    NSLog(@"3");    
-}    
+`    - (void)viewDidLoad    
+    {    
+        [super viewDidLoad];    
+        NSLog(@"1");    
+        dispatch_sync(dispatch_get_main_queue(), ^{    
+            NSLog(@"2");     
+        });    
+        NSLog(@"3");    
+    }    
 `
 **参考答案**： 只输出：1 。发生主线程锁死。    
