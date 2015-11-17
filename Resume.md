@@ -32,7 +32,7 @@ Work as the iOS Developer & Manager at Beijing Jiaparts Technology Ltd. I'm curr
 
 `March 2015 - August 2015 / Wuhan, Hubei, China`    
 **Freelancer & Indie App Developer**    
-No official job during this period, stayed at home working on my own apps and some outsourcing projects, travelled to south China in the summer.     
+No official job during this period, stayed at home working on my own apps and some outsourced projects, travelled to south China in the summer.     
 
 `Febuary 2013 - March 2015 / Wuhan, Hubei, China`    
 **Principal Software Engineer at Gagein Inc.**    
