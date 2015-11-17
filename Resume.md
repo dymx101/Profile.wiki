@@ -24,7 +24,16 @@ I have been a software developer and research professional with 10+ years experi
 - Experience with Android development
 
 
-## Experience
+## Experience    
+
+`August 2015 - Present / Wuhan, Hubei, China`    
+**IOS DEV Manager**    
+Work as the iOS Developer & Manager at Beijing Jiaparts Technology Ltd. I'm currently designing and implementing the iOS app of the company's automobile e-commercial platform, recruiting and managing engineers to build an iOS DEV team.     
+
+`March 2015 - August 2015 / Wuhan, Hubei, China`    
+**Freelancer & Indie App Developer**    
+No official job during this period, stayed at home working on my own apps and some outsourcing projects, travelled to south China in the summer.     
+
 `Febuary 2013 - March 2015 / Wuhan, Hubei, China`    
 **Principal Software Engineer at Gagein Inc.**    
 Working on Gagein Mobile app, designed, implemented and released the iOS app, lead the mobile DEV team to deliver high quality product.    
