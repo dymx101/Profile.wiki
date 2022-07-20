@@ -10,15 +10,17 @@
 
 Working on the Grab Passenger and Driver App for iOS:
 
-- Worked on Rating and Tipping  feature for GrabFood, enabling Customers to rate and tip the Merchants who provide food and the Drivers wo deliver food.
+- `GrabFood`: Worked on Rating and Tipping feature for GrabFood, enabling Customers to rate and tip the Merchants who provide food and the Drivers wo deliver food.
 
-- Worked on GrabAssistant product, which helped customers to purchase essential food and groceries without leaving their home during COVID-19 period.
+- `GrabAssistant`: Worked on GrabAssistant product, which helped customers to purchase essential food and groceries without leaving their home during COVID-19 period.
 
-- Worked with the team to redesigned and polished GrabExpress UX, implemented and delivered new flows which helped customers to deliver easlier and faster, and drived the express bookings and revenue to the next level.
+- `GrabExpress`: Worked with the team to redesigned and polished GrabExpress UX, implemented and delivered new flows which helped customers to deliver easier and faster, and drove the express bookings and revenue to the next level.
 
 - Created Internal tools to increase developer's productivity, Eg  tool for Product Analysis Instrumentations code generation, which converts PA documents and generate native code for multiple mobile platform. 
 
-- Working on multiple Trasnport projects, such as GrabGifts which allows customers to send vouchers as gifts to their loved ones, Booksmart to redesign the transport flow which provides faster booking and richer contents to the customer.
+- `Transport` Working on multiple `Transport` projects, such as `GrabGifts` which allows customers to send vouchers as gifts to their loved ones, `Booksmart` to redesign the transport flow which provides faster booking and richer contents to the customer.
+
+- Recently, I am working on a useful engineering tool for detecting memory leak using Unit Tests, which has detected and fixed 30+ memory leaks in my team's scope.
 
 **FUNDING SOCIETIES**    Aug 2018 —Sep 2019    
 `Senior iOS Developer`    
@@ -94,7 +96,10 @@ Hubei Luqiao Group is one of the biggest Highway construction company in China.
   [Agoda iOS App](https://itunes.apple.com/app/id440676901?mt=8)    
   [Funding Societies](https://itunes.apple.com/app/id1108023092?mt=8)    
   [Manga Monster (Personal App)](https://itunes.apple.com/app/id1378089411?mt=8)    
-  [Book Reader App (Personal App, In Chinese)](https://itunes.apple.com/us/app/id1048841592?ls=1&mt=8)    
+  [Book Reader App (Personal App, In Chinese)](https://itunes.apple.com/us/app/id1048841592?ls=1&mt=8)  
+
+* I like to create useful open sourced code for the developer community, this is one of my open source repo in Github:
+  [DYMRollingBanner](https://github.com/dymx101/DYMRollingBanner)
 
 * I am also familiar with some other languages such as Java and Kotlin, I also have some experience in Android App Development, here is one of my personal Android App in the PlayStore:    
   [Gym Trainer App](https://play.google.com/store/apps/details?id=com.petraapps.gymtrainer.free)    
