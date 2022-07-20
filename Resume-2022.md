@@ -77,16 +77,18 @@ Hubei Luqiao Group is one of the biggest Highway construction company in China.
 
 * In March 2016, I joined Agoda as an iOS develper and started my life as an expat in Bankok. Agoda is very multi-cultural, people of different races comes from different countries work there. The mobile team of Agoda grows very fast, the number of developers increased from 20 to 100 in a year...and it changes the way we were working in...e.g. we changed the architecture from MVVM to VIPER, we started CI & CD, I started writing Unit/UI Tests to fully cover each line of code.    
 
-* For personal reason, I left Agoda in June 2017, since them I was working on my personal apps until recently I came to Singapore, now I am working as Senioir Mobile Engineer at Grab for more than two years.
+* For personal reason, I left Agoda in June 2017, and spend 1 year self-employed for my personal mobile projects.
+
+* Since 2018 I started my new journey in Singapore as mobile engineer, i worked at Funding Societies for 1 year then moved to Grab, now I am working as Senioir Mobile Engineer at Grab for around 3 years.
 
 ## My Tech Stack   
-* I am proficient in swift and Objective-C, XCode, Git, Cocoapods.    
+* I am proficient in swift and Objective-C, XCode, Git, Cocoapods and other common dev tools.    
 * I know different parts of iOS framework well (from database, networking all the way to UI and animation).    
 * I am obsessed in writing high quality code and I am improving it in day to day work.    
-* I am comfortable with different architectures like MVVM, VIPER, Coordinator, RIBs, I have practical experience in using these architectures as well as common design patterns for iOS development.    
+* I am comfortable with different architectures like MVVM, VIPER, Coordinator, RIBs, I have practical experience in using these architectures and other common design patterns for iOS development.    
 * I am familiar with reactive programming in Swift (I love RxSwift, now started to learn Combine).    
 * I am keen to refractor the codebase, extracting common logics for reuse, creating libraries for future development.    
-* I love TDD, I am familiar in writing Unit Tests, UI Tests, I have setup fastlane to automate the app delivery, I understand how CI & CD works, I know about a few CI services.    
+* I love TDD, I am familiar in writing Unit Tests, UI Tests, I am familiar with CI & CD.    
 * With a deep understanding to mobile development, I think I know very well on how to develop a great app from scratch.    
 * I was working at some great companies on some great apps, I have developed some personal apps also, you could find them in the AppStore, here are some of my recent apps:    
   [Agoda iOS App](https://itunes.apple.com/app/id440676901?mt=8)    
